@@ -1,7 +1,7 @@
 {
     "name": "vscode-ime-fix",
     "version": "1.0.0",
-    "description": "A wrapper for TUI applications to fix IME cursor positioning in VSCode terminal on Windows",
+    "description": "Fix IME cursor positioning in VSCode terminal on Windows for TUI applications",
     "type": "module",
     "bin": {
         "vscode-ime-fix": "./bin/cli.js",
@@ -20,13 +20,13 @@
         "chinese",
         "input"
     ],
-    "author": "",
+    "author": "bluenoah1991",
     "license": "MIT",
     "engines": {
         "node": ">=14.0.0"
     },
     "repository": {
         "type": "git",
-        "url": ""
+        "url": "git+https://github.com/bluenoah1991/vscode-ime-fix.git"
     }
 }
